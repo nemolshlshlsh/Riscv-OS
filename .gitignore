@@ -1,0 +1,23 @@
+# 编译产物
+*.elf
+*.o
+*.a
+kernel.ld
+virt.dtb
+
+# 临时输出文件（保留实验报告PDF）
+*.txt
+*.md
+!README.md
+!*.md
+实验报告.pdf
+
+# 可执行文件
+print_*
+test_*
+quick_test.sh
+run_*.sh
+
+# IDE配置
+.vscode/
+
